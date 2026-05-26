@@ -1,0 +1,17 @@
+<html>
+<head>
+<title>Borrar</title>
+</head>
+<body>
+
+<?php
+session_start();
+if (isset($_POST["borrar"])){
+        $posicion = $_POST["posicion"];
+        $array_productos = $_SESSION["productos"];
+	unset($_SESSION[$array_productos][$posicion];
+}
+
+?>
+</body>
+</html>
