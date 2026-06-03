@@ -22,6 +22,8 @@ if (isset($_POST["editar"])) {
         preu: <input type="text" name="preu" value="<?php echo $producto['preu']; ?>"/><br/>
         stock: <input type="text" name="stock" value="<?php echo $producto['stock']; ?>"/><br/>
         categoria: <input type="text" name="categoria" value="<?php echo $producto['categoria']; ?>"/><br/>
+        pais: <input type="text" name="pais" value="<?php echo $producto['pais']; ?>"/><br/>
+        marca: <input type="text" name="marca" value="<?php echo $producto['marca']; ?>"/><br/>
 
 
 
@@ -38,6 +40,8 @@ if (isset($_POST["editar"])) {
     $array_productos[$posicion]["preu"] = $_POST["preu"];
     $array_productos[$posicion]["stock"] = $_POST["stock"];
     $array_productos[$posicion]["categoria"] = $_POST["categoria"];
+    $array_productos[$posicion]["pais"] = $_POST["pais"];
+    $array_productos[$posicion]["marca"] = $_POST["marca"];
 
 
 
@@ -53,3 +57,4 @@ if (isset($_POST["editar"])) {
 
 </body>
 </html>
+

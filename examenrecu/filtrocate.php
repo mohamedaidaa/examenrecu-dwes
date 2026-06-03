@@ -1,10 +1,6 @@
 <html>
-<head>
-<title>Mi Formulario</title>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
-</head>
 <body>
-<h2>Listado de productos en venta por categoria:</h2>
+
 <?php
 session_start();
 if (isset($_POST['categoria']) && !empty($_POST['categoria'])) {

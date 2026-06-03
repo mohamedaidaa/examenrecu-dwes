@@ -18,6 +18,8 @@ if (isset($_POST["detalle"])){
         echo "<li> preu: ".$array_productos[$posicion]["preu"]."</li>";
         echo "<li> stock: ".$array_productos[$posicion]["stock"]."</li>";
         echo "<li> categoria: ".$array_productos[$posicion]["categoria"]."</li>";
+        echo "<li> pais: ".$array_productos[$posicion]["pais"]."</li>";
+        echo "<li> marca: ".$array_productos[$posicion]["marca"]."</li>";
 
 	echo "</ul>";
 

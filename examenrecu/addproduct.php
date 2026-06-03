@@ -19,6 +19,8 @@ distribuidor: <input type="text" name="distribuidor"/><br/>
 preu <input type="text" name="preu"/><br/>
 stock: <input type="text" name="stock"/><br/>
 categoria: <input type="text" name="categoria"/><br/>
+pais: <input type="text" name="pais"/><br/>
+marca: <input type="text" name="marca"/><br/>
 
 
 <input type="submit" name ="nuevoproducto" value="Guardar">
@@ -32,6 +34,8 @@ $producto["distribuidor"] = $_POST["distribuidor"];
 $producto["preu"] = $_POST["preu"];
 $producto["stock"] = $_POST["stock"];
 $producto["categoria"] = $_POST["categoria"];
+$producto["pais"] = $_POST["pais"];
+$producto["marca"] = $_POST["marca"];
 
 
 $array_productos = $_SESSION["productos"];

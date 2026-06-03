@@ -13,9 +13,32 @@
 
 <br><br>
 
-<h3>Agregar nuevo producto:</h3>
+
 <form action="addproduct.php" method="POST">
-<input type="submit" name="add" value="Nuevo producto" />
+<input type="submit" name="add" value="nuevo producto" />
+</form>
+
+
+<h1>ingressa la marca del producto</h1>
+
+<form action="filtromarca.php" method="GET">
+<input type="text" name="marca"/>
+<input type="submit" name="fmarca" value="Buscar" />
+</form>
+
+<h1>precio filtro</h1>
+
+<form action="preciofiltro.php" method="POST">
+ <input type="text" name="min"/>
+ <input type="text" name="max"/>
+<input type="submit" name="fpreu" value="Buscar" />
+</form>
+
+<h1>aumentar</h1>
+
+<form action="aumentar.php" method="POST">
+ <input type="text" name="total"/>
+<input type="submit" name="faumentar" value="Buscar" />
 </form>
 
 
